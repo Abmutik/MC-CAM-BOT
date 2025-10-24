@@ -1,3 +1,4 @@
+ENG
 0: download node.js
 1: unpack files somewhere
 2: click on path to files and type "cmd"
@@ -5,3 +6,11 @@
 4: edit code with any code redactor and switch server IP, Bot name, Discord Bot token, Your discord ID
 5: type cmd in path for files again and in cmd type "node bot.js"
 6: enjoy 
+
+RU
+0: скачиваем node.js(обязательно)
+1: распаковываем файлы в папку, у которой на пути нет кирилицы
+2: нажимаем на путь к файлам и пишем там cmd
+3: в cmd пишем "npm install mineflayer discord.js vec3 prismarine-viewer canvas" и у нас начинается скачивание модулей
+4:открываем файл bot.js в любом редакторе кода и меняем токен бота, айди пользователя в дискорд, айпи сервера и ник бота
+5:повторяем П2 и пишем "node bot.js"
